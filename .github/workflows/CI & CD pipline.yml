@@ -30,7 +30,7 @@ jobs:
   CD:
     runs-on: ubuntu-latest
     needs: CI
-    if: github.ref == 'refs/heads/main' # only run on main branch
+    if: github.ref == 'refs/heads/main1234' # only run on non existing branch (temporarily stop)
     env:
       REGISTRY: ghcr.io
       IMAGE_NAME: ${{ github.repository }}
