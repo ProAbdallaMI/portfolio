@@ -34,9 +34,9 @@ src/
 4. Build for production: `npm run build`
 
 ## Contact
-- GitHub: [@ProAbdallaMI](https://github.com/ProAbdallaMI)
+- GitHub: [@ProAbdallaMI](https://github.com)
 - Role: Frontend Developer | React Developer
-- Portfolio: [View Live Site](#) <!-- Add your deployed portfolio URL here -->
+- Portfolio: [View Live Site](https://github.io)
 
 ## License
 This project is open source and available under the [MIT License](LICENSE).

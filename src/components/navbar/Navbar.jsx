@@ -38,10 +38,10 @@ const Navbar = () => {
 					<a href="#">Portfolio</a>
 				</div>
 
-				<div onClick={() => setNavbarStatus((prev) => !prev)} className={`absolute h-screen top-0 w-full -left-full transition-all duration-200 md:static md:left-0 md:h-auto ${
-							navbarStatus ? "translate-x-full md:translate-0" : ""
+				<div onClick={() => setNavbarStatus((prev) => !prev)} className={`fixed inset-0 h-screen top-0 w-full -left-full transition-all duration-300 ease-out md:static md:inset-auto md:left-0 md:h-auto ${
+							navbarStatus ? "translate-x-full bg-black/25 backdrop-blur-[1px] md:translate-0 md:bg-transparent" : ""
 						}`}>
-					<div onClick={() => setNavbarStatus((prev) => !prev)}
+					<div onClick={(e) => e.stopPropagation()}
 						className={`w-70/100 h-screen overflow-y-auto absolute top-0 left-0 z-10 shadow-2xl bg-white p-10 md:h-auto md:shadow-none md:static md:w-full md:overflow-y-hidden`}
 					>
 						<Sidebar />

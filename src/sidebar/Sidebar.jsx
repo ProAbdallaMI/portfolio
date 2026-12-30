@@ -43,7 +43,7 @@ const Sidebar = () => {
 				<img
 					src={photo}
 					alt="profile"
-					className="rounded w-20"
+					className="rounded w-20 ring-2 ring-primary/40 shadow-sm transition-transform duration-300 hover:scale-105"
 				/>
 
 				{/* name and links */}
@@ -56,19 +56,18 @@ const Sidebar = () => {
 				<div className="flex gap-2">
 					<a
 						href="https://www.linkedin.com/in/abdalla-mohamed-ashag/"
-						className=""
+						className="transition-transform duration-200 hover:-translate-y-1"
 					>
-						<FaLinkedinIn className="size-7 p-2 rounded-md bg-primary" />
+						<FaLinkedinIn className="size-7 p-2 rounded-md bg-primary transition-shadow duration-200 hover:shadow-md" />
 					</a>
-					<a href="https://github.com/proabdallami" className="">
-						<PiGithubLogoFill className="size-7 p-2 rounded-md bg-primary" />
+					<a href="https://github.com/proabdallami" className="transition-transform duration-200 hover:-translate-y-1">
+						<PiGithubLogoFill className="size-7 p-2 rounded-md bg-primary transition-shadow duration-200 hover:shadow-md" />
 					</a>
-                    
-					<a href="https://abdallamohamed.com" className="">
-						<TbWorld className="size-7 p-2 rounded-md bg-primary" />
+					<a href="https://abdallamohamed.com" className="transition-transform duration-200 hover:-translate-y-1">
+						<TbWorld className="size-7 p-2 rounded-md bg-primary transition-shadow duration-200 hover:shadow-md" />
 					</a>
-                    <a href="mailto:abdallamohamedb11@gmail.com" className="">
-						<MdOutlineMail className="size-7 p-2 rounded-md bg-primary" />
+					<a href="mailto:abdallamohamedb11@gmail.com" className="transition-transform duration-200 hover:-translate-y-1">
+						<MdOutlineMail className="size-7 p-2 rounded-md bg-primary transition-shadow duration-200 hover:shadow-md" />
 					</a>
 				</div>
 			</div>
@@ -108,15 +107,14 @@ const Sidebar = () => {
 			<hr className="text-background w-full" />
 
 			{/* download CV button */}
-			<div className="flex justify-center gap-x-3 bg-primary text-secondary px-5 py-2 w-full font-bold">
-				<a
-					href="https://drive.google.com/uc?export=download&id=1Aw4T8xL5U0SQ31zkWNTkd3TvxMeUe3ZL"
-					download={"Frontend Developer.pdf"}
-				>
-					<button>Download CV</button>
-				</a>
-				<img src={downloadIcon} alt="download icon" />
-			</div>
+			<a
+				href="https://drive.google.com/uc?export=download&id=1Aw4T8xL5U0SQ31zkWNTkd3TvxMeUe3ZL"
+				download={"Frontend Developer.pdf"}
+				className="group flex justify-center items-center gap-x-3 bg-primary text-secondary px-5 py-2.5 w-full font-bold rounded-sm shadow-xs transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md active:translate-y-0"
+			>
+				<span>Download CV</span>
+				<img src={downloadIcon} alt="download icon" className="transition-transform duration-300 group-hover:translate-y-0.5" />
+			</a>
 		</aside>
 	);
 };

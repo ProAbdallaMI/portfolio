@@ -1,4 +1,5 @@
 import Certificate from "../components/education/Certificate";
+import Reveal from "../components/Reveal";
 
 const IT = {
 	school: "University Of Sudan",
@@ -16,17 +17,25 @@ const IBM = {
 
 const education = () => {
 	return (
-		<section className="flex flex-col gap-5 justify-center items-center">
-			<h1 className="text-2xl font-bold">Education</h1>
-			<p className="text-paragraph w-70/100 text-center">
-				Education has given me the foundation to think critically, solve
-				problems, and keep learning. It has opened opportunities for me
-				to grow personally and professionally toward my career goals.
-			</p>
-			<div className="bg-white w-full p-10">
-				<Certificate certData={IT} />
+		<section id="education" className="flex flex-col gap-5 justify-center items-center">
+			<Reveal>
+				<h1 className="text-2xl font-bold">Education</h1>
+			</Reveal>
+			<Reveal delay={100} className="w-70/100">
+				<p className="text-paragraph text-center">
+					Education has given me the foundation to think critically, solve
+					problems, and keep learning. It has opened opportunities for me
+					to grow personally and professionally toward my career goals.
+				</p>
+			</Reveal>
+			<div className="bg-white w-full p-10 rounded-sm shadow-xs">
+				<Reveal direction="left" delay={150}>
+					<Certificate certData={IT} />
+				</Reveal>
 				<hr className="text-background w-full my-5" />
-				<Certificate certData={IBM} />
+				<Reveal direction="left" delay={250}>
+					<Certificate certData={IBM} />
+				</Reveal>
 			</div>
 		</section>
 	);

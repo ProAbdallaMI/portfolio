@@ -12,12 +12,11 @@ const AsideList = ({ title, dataSet }) => {
 								{dataSet[item]}%{" "}
 							</span>
 						</div>
-						<div className="w-full rounded flex border-1 border-primary p-[1px]">
-							<progress
-								className="w-full h-1 [&::-webkit-progress-bar]:bg-transparent [&::-webkit-progress-value]:bg-primary [&::-webkit-progress-value]:rounded"
-								value={dataSet[item]}
-								max={100}
-							></progress>
+						<div className="w-full rounded flex border-1 border-primary p-[1px] overflow-hidden">
+							<div
+								className="h-1 bg-primary rounded animate-progress-fill"
+								style={{ width: `${dataSet[item]}%`, animationDelay: `${index * 100}ms` }}
+							/>
 						</div>
 					</div>
 				))}

@@ -1,4 +1,5 @@
 import ProjectCard from "../components/projects/ProjectCard";
+import Reveal from "../components/Reveal";
 import sudamallIcon from "../assets/sudamall.jpg"
 import doItIcon from "../assets/doItIcon.png"
 import eplantIcon from "../assets/eplantIcon.webp";
@@ -24,15 +25,25 @@ const plantShopping = {
 
 const Projects = () => {
 	return (
-		<section className="flex flex-col gap-5 justify-center items-center">
-			<h1 className="text-2xl font-bold">Projects</h1>
-			<p className="text-paragraph w-70/100 text-center">
-				Here is my live projects along with there links to take a look for different functionalities
-			</p>
-            <div className="flex justify-center items-center flex-wrap gap-5 w-full p-10">
-				<ProjectCard projectCard={sudamall} />
-				<ProjectCard projectCard={doIt} />
-				<ProjectCard projectCard={plantShopping} />
+		<section id="projects" className="flex flex-col gap-5 justify-center items-center">
+			<Reveal>
+				<h1 className="text-2xl font-bold">Projects</h1>
+			</Reveal>
+			<Reveal delay={100} className="w-70/100">
+				<p className="text-paragraph text-center">
+					Here is my live projects along with there links to take a look for different functionalities
+				</p>
+			</Reveal>
+			<div className="flex justify-center items-stretch flex-wrap gap-5 w-full p-10">
+				<Reveal delay={100} className="max-w-sm md:w-30/100 flex">
+					<ProjectCard projectCard={sudamall} />
+				</Reveal>
+				<Reveal delay={200} className="max-w-sm md:w-30/100 flex">
+					<ProjectCard projectCard={doIt} />
+				</Reveal>
+				<Reveal delay={300} className="max-w-sm md:w-30/100 flex">
+					<ProjectCard projectCard={plantShopping} />
+				</Reveal>
 			</div>
 		</section>
 	);
