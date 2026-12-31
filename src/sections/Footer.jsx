@@ -1,5 +1,9 @@
 const Footer = () => {
-    return <div className="w-full h-10 flex justify-center items-center bg-white text-xs">2025 All Rights Reserved. ABDALLA MOHAMED ASHAG</div>
-}
+    return (
+        <footer className="w-full py-3 px-4 flex justify-center items-center text-center bg-white rounded-sm shadow-xs text-xs">
+            {new Date().getFullYear()} All Rights Reserved. ABDALLA MOHAMED ASHAG
+        </footer>
+    );
+};
 
 export default Footer;

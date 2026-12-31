@@ -1,7 +1,7 @@
 const AsideList = ({ title, dataSet }) => {
 	return (
 		<div className="flex flex-col w-full gap-5">
-			<h1 className="font-bold">{title}</h1>
+			<h3 className="font-bold">{title}</h3>
 			<div className="flex flex-col w-full gap-3">
 				{Object.keys(dataSet).map((item, index) => (
 					<div key={index} className="text-paragraph flex flex-col">

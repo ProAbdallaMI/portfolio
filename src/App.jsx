@@ -6,14 +6,14 @@ import Projects from "./sections/Projects";
 
 function App() {
 	return (
-		<div className="flex flex-col gap-15 bg-background text-secondary text-sm md:flex-row md:gap-5 md:pr-5">
+		<div className="min-h-screen flex flex-col gap-8 sm:gap-10 lg:gap-12 bg-background text-secondary text-sm pt-14 lg:pt-0 lg:flex-row lg:items-start lg:gap-5 lg:pr-5 max-w-[1600px] mx-auto">
 			<Navbar />
-			<div className="flex flex-col gap-15 md:flex md:flex-col md:w-75/100 md:gap-15">
+			<main className="flex flex-col gap-10 sm:gap-12 lg:gap-14 w-full px-4 sm:px-6 lg:px-0 lg:w-3/4 xl:w-[77%]">
 				<Home />
 				<Education />
 				<Projects />
 				<Footer />
-			</div>
+			</main>
 		</div>
 	);
 }
